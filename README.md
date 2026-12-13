@@ -1,0 +1,3 @@
+# DungeonBalance AI
+Ejecutar DungeonBalance_AI.ipynb en Google Colab, preferentemente GPU T4. El notebook descarga FIREBALL original por streaming y realiza extracción, particiones, entrenamiento y evaluación. Si falla la red, configurar ARCHIVO_LOCAL. Para reproducir sin red, extraer data/encuentros.csv y data/extraccion.json del ZIP en la carpeta data del proyecto. Los identificadores se recodifican conservando grupos. Los índices publicados permiten verificar las particiones. Consultar la licencia CC BY 4.0 del dataset original y citar Zhu et al. (2023). Se incluye una copia tabular sin identificadores originales. Los índices exportados corresponden al caché identificado por SHA-256. No reentrenar tras consultar prueba.
+# RichiProyectoBienChido

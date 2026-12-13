@@ -1,0 +1,12 @@
+concepto,cantidad
+archivos_leidos,16480
+bandos_ambiguos,4124
+pv_finales_invalidos,7037
+jugadores_cambiantes,771
+inicio_o_fin_incompleto,1317
+valido,1500
+pv_iniciales_invalidos,848
+nivel_faltante_o_invalido,13
+tamano_atipico,2
+ac_faltante_o_invalida,5
+incompletos_al_detener,863

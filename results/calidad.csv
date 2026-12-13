@@ -1,0 +1,10 @@
+,tipo,faltantes,unicos
+p_n,int64,0,8
+p_hp_max,float64,0,444
+p_hp_inicial,float64,0,450
+p_ac_media,float64,0,138
+p_nivel_medio,float64,0,156
+m_n,int64,0,28
+m_hp_max,float64,0,513
+m_ac_media,float64,0,193
+vida_final,float64,0,795

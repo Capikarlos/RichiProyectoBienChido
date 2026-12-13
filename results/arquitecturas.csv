@@ -1,0 +1,28 @@
+modelo,capa,tipo,entrada,salida,parametros,dropout
+MLP,net.0,Linear,8,64,576,0.0
+MLP,net.1,ReLU,—,—,0,0.0
+MLP,net.2,Dropout,—,—,0,0.15
+MLP,net.3,Linear,64,32,2080,0.0
+MLP,net.4,ReLU,—,—,0,0.0
+MLP,net.5,Linear,32,1,33,0.0
+MLP,net.6,Sigmoid,—,—,0,0.0
+Dos ramas,p.0,Linear,5,32,192,0.0
+Dos ramas,p.1,ReLU,—,—,0,0.0
+Dos ramas,p.2,Linear,32,16,528,0.0
+Dos ramas,p.3,ReLU,—,—,0,0.0
+Dos ramas,m.0,Linear,3,32,128,0.0
+Dos ramas,m.1,ReLU,—,—,0,0.0
+Dos ramas,m.2,Linear,32,16,528,0.0
+Dos ramas,m.3,ReLU,—,—,0,0.0
+Dos ramas,head.0,Linear,32,32,1056,0.0
+Dos ramas,head.1,ReLU,—,—,0,0.0
+Dos ramas,head.2,Dropout,—,—,0,0.15
+Dos ramas,head.3,Linear,32,1,33,0.0
+Dos ramas,head.4,Sigmoid,—,—,0,0.0
+MLP sin monstruos,net.0,Linear,5,64,384,0.0
+MLP sin monstruos,net.1,ReLU,—,—,0,0.0
+MLP sin monstruos,net.2,Dropout,—,—,0,0.15
+MLP sin monstruos,net.3,Linear,64,32,2080,0.0
+MLP sin monstruos,net.4,ReLU,—,—,0,0.0
+MLP sin monstruos,net.5,Linear,32,1,33,0.0
+MLP sin monstruos,net.6,Sigmoid,—,—,0,0.0

@@ -1,0 +1,4 @@
+particion,antes,n,canales
+train,1202,353,142
+val,146,70,35
+test,152,152,63

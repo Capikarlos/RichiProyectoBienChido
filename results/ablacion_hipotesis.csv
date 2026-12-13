@@ -1,0 +1,4 @@
+comparacion,delta_MAE,reduccion_pct,interpretacion
+Dos ramas vs regresión lineal,0.01397007703781128,5.5006845961868205,Hipótesis respaldada
+Dos ramas vs MLP,0.0006634245316187448,,Dos ramas menor MAE
+MLP vs MLP sin monstruos,0.03900264203548434,,Datos de monstruos reducen MAE

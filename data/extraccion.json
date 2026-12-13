@@ -1,0 +1,23 @@
+{
+  "origen": "https://datasets.mechanus.zhu.codes/fireball-anonymized-nov-28-2022-kfdjl.tar.gz",
+  "limite_minutos": 15,
+  "limite_solicitado": 1500,
+  "conteos": {
+    "archivos_leidos": 16480,
+    "bandos_ambiguos": 4124,
+    "pv_finales_invalidos": 7037,
+    "jugadores_cambiantes": 771,
+    "inicio_o_fin_incompleto": 1317,
+    "valido": 1500,
+    "pv_iniciales_invalidos": 848,
+    "nivel_faltante_o_invalido": 13,
+    "tamano_atipico": 2,
+    "ac_faltante_o_invalida": 5,
+    "incompletos_al_detener": 863
+  },
+  "n": 1500,
+  "segundos_extraccion": 695.8960952000016,
+  "sha256_csv": "aa22dc173828d9deb9980a5fc3efd13cbeb6673cd7d85128cf4dd9afef7d1300",
+  "licencia": "CC BY 4.0",
+  "version_extractor": 1
+}
