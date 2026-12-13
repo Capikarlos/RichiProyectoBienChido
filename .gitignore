@@ -1,0 +1,16 @@
+pycache/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+*.zip
+*.tar.gz
+*.tmp
+.ipynb_checkpoints/
